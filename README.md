@@ -213,16 +213,16 @@ A separate visualization is generated to display the analytical temperature fiel
 
 This provides a reference for examining the numerical temperature distribution against the theoretical solution.
 
+---
+### Screenshots  
+Numerical Solution  
+![alt text](image.png)  
 
-### *Screenshots*
-Numerical Solution
-![alt text](image.png)
+Analytical Solution  
+![alt text](image-1.png)  
 
-Analytical Solution
-![alt text](image-1.png)
-
-Parameters and iterations to produce analytical solution
-![alt text](image-2.png)
+Parameters and iterations to produce analytical solution  
+![alt text](image-2.png)  
 
 
 ---
